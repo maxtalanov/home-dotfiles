@@ -1,2 +1,2 @@
-# home-dotenv-files
+# home-dotfiles
 Конфигурации для настройки окружения CLI 
